@@ -35,16 +35,6 @@
 			path = Arbeidsskrav_1;
 			sourceTree = "<group>";
 		};
-		801AE71D2E801FE3005BF101 /* Arbeidsskrav_1Tests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Arbeidsskrav_1Tests;
-			sourceTree = "<group>";
-		};
-		801AE7272E801FE3005BF101 /* Arbeidsskrav_1UITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Arbeidsskrav_1UITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,8 +66,6 @@
 			isa = PBXGroup;
 			children = (
 				801AE70E2E801FE2005BF101 /* Arbeidsskrav_1 */,
-				801AE71D2E801FE3005BF101 /* Arbeidsskrav_1Tests */,
-				801AE7272E801FE3005BF101 /* Arbeidsskrav_1UITests */,
 				801AE70D2E801FE2005BF101 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,9 +118,6 @@
 			dependencies = (
 				801AE71C2E801FE3005BF101 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				801AE71D2E801FE3005BF101 /* Arbeidsskrav_1Tests */,
-			);
 			name = Arbeidsskrav_1Tests;
 			packageProductDependencies = (
 			);
@@ -152,9 +137,6 @@
 			);
 			dependencies = (
 				801AE7262E801FE3005BF101 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				801AE7272E801FE3005BF101 /* Arbeidsskrav_1UITests */,
 			);
 			name = Arbeidsskrav_1UITests;
 			packageProductDependencies = (
@@ -407,10 +389,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "gokstad.Arbeidsskrav-1";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -446,10 +428,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "gokstad.Arbeidsskrav-1";
 				PRODUCT_NAME = "$(TARGET_NAME)";
